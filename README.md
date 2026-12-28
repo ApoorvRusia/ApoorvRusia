@@ -31,52 +31,80 @@
 <details>
 <summary><b>Sr. Consultant — CloudEnd / Dentsu Creative</b></summary>
 
-- AI analysis of BigQuery usage logs — projected 15–20% cloud spend reduction
-- Generative AI text-to-SQL in Slack — 80+ marketing leaders doing self-service analysis
-- Data pipelines feeding Tableau dashboards with real-time refresh
-- Audience Selection Platform — standardized, stratified control-group analysis
-- Customer 360 data solutions — 800+ data features for targeting
+- Developed AI-powered solution analyzing BigQuery usage logs and diagnosing performance inefficiencies, leading to projected 15–20% reduction in cloud spend through statistical analysis of query patterns
+- Engineered a generative AI text-to-SQL solution integrated with Slack, empowering 80+ marketing leaders to perform autonomous, self-service data analysis
+- Built and maintained data pipelines feeding Tableau dashboards, ensuring data integrity and real-time refresh capabilities
+- Spearheaded Audience Selection Platform development enabling standardized, stratified control group analysis for marketing campaigns with advanced segmentation capabilities
+- Designed data solutions for Customer 360 projects, leveraging 800+ data features for in-depth customer analysis and campaign targeting
 
 </details>
 
 <details>
 <summary><b>Director of Data Engineering — Dentsu Creative</b></summary>
 
-- Audience selection platform — Airflow, BigQuery, CI/CD, Pub/Sub, Python, Cloud Functions
-- GenAI internal products and prototypes with cloud and open-source LLMs
-- Managed 3 data engineering teams, 12+ members — design, optimization, hiring, best practices
-- Client delivery — tailored solutions, timely and budget-conscious
+- Engineered audience selection platform leveraging Airflow, BigQuery, CI/CD, Pub/Sub, Python, and Cloud Functions for personalized multi-channel campaigns
+- Created GenAI-based internal products and prototypes to automate and increase data product performance using cloud and open-source LLMs
+- Managed 3 data engineering teams with 12+ members in pipeline design, optimization, hiring, and establishing best practices
+- Collaborated with clients to deliver tailored solutions for business objectives through timely, budget-conscious project delivery
 
 </details>
 
 <details>
 <summary><b>Manager, Data Analytics, Strategy & Insights — Wayfair</b></summary>
 
-- Cloud MDM system unifying millions of leads across North America and Europe
-- Automated data quality analysis — data consistency up 40%
-- Led 4+ FTEs — enterprise account analysis, Salesforce data structuring
-- MDM-driven marketing — campaigns contributing ~$68M gross revenue
-- GenAI/LLM prototypes for email outreach and content review
-- Data governance — data issues down ~52% across B2B
+- Directed team to design cloud-based Master Data Management (MDM) system unifying millions of leads across North America and Europe
+- Initiated project to automate data quality analysis, improving data consistency by 40% and ensuring reliable business intelligence
+- Led team of 4+ FTEs for Enterprise account analysis and Salesforce data structuring, optimizing lead management and sales efficiency
+- Leveraged MDM system to fine-tune marketing strategies, resulting in campaigns contributing to approximately $68M in Gross Revenue
+- Led development of GenAI and LLM-powered prototypes to automate email outreach and content review, significantly boosting productivity
+- Drove data quality improvement, establishing governance practices that reduced data issues by approximately 52% across B2B organization
 
 </details>
 
 <details>
 <summary><b>Sr. Data Engineer Lead — The Home Depot</b></summary>
 
-- Led 12+ engineers — marketing data for 4,000+ campaigns, 500+ vendors, 16+ platforms, $3B revenue
-- Anomaly detection, validation, and governance on 10 TB/week of third-party data
-- dbt QC framework — troubleshooting down 50%, pipeline runtime down 40%
-- Mentoring, code reviews, interviews, best practices, product strategy
+- Led 12+ data engineers creating data architecture and pipelines for marketing initiatives handling 4000+ campaigns for 500+ vendors in 16+ platforms, generating $3 billion in revenue
+- Set up anomaly detection, validation, and governance processes on 10TB of 3rd-party data ingested weekly using Airflow, Python, PySpark, and BigQuery
+- Developed DBT-based QC framework reducing troubleshooting by 50% and optimized pipelines cutting runtime by 40%
+- Mentored engineers, performed code reviews, conducted interviews, established best practices, and developed product strategies
 
 </details>
 
 <details>
 <summary><b>Data Engineer — Envestnet</b></summary>
 
-- AWS migration of 65+ databases with CDC — saved $200K+ and 3,000+ hours
-- AWS encryption and masking for PII from 200+ custodians and vendors
-- Confidential file packaging — performance up 60%, maintenance down 40%
+- Spearheaded AWS cloud migration of 65+ databases with CDC using DMS and optimizing ETL pipelines. Saved $200K+ and 3000+ work hours
+- Developed AWS Data Encryption/Masking solution managing PII data from 200+ Custodians and 3rd party vendors
+- Created AWS File Packaging Solution for confidential data transfer. Increased performance by 60%, reduced maintenance by 40%
+
+</details>
+
+<details>
+<summary><b>Data Engineer Consultant — WebbMason Analytics</b></summary>
+
+- Developed customer retention model with segmentation for Champion Energy, Houston-based energy company
+- Performed data overhaul and architecture design for Clear Balance achieving Power BI dashboards with strategic customer insights
+- Revamped customer care process E2E for Shade Store, enhancing satisfaction with automated workflows and dashboards
+- Worked on Connected Car Data from 200K+ OEM vehicles for Avis Budget Group, powering prototypes for new initiatives
+
+</details>
+
+<details>
+<summary><b>Graduate Research Assistant — Pennsylvania State University</b></summary>
+
+- Modeled large-scale bike-sharing system using Discrete Event Simulation, automating incentive-based rebalancing scheme
+- Developed time series forecasting model predicting bike demand for 60+ stations, analyzing weather impact
+- Partnered with Chester County Economic Development Council building centralized data center with reporting capabilities
+
+</details>
+
+<details>
+<summary><b>Senior Data Analyst, Hitech — Tata Consultancy Services</b></summary>
+
+- Created Automation Testing Framework saving $100K+ & 1500+ man-hours with big data-driven testing
+- Created Python web crawler achieving efficient internal search engine for PwC UK and USA
+- Created ML models for trend analysis, forecasting, client retention, client segregation, and investment sector recommendation
 
 </details>
 
