@@ -12,7 +12,6 @@
 
 ### Experience
 
-**12+ engineers led · 10 TB/week governed · 300+ LLMs through one CLI · 40 LLM eval cases across 7 models**
 
 <details open>
 <summary><b>Sr. Consultant, Data Analytics & Engineering — KForce Consulting</b></summary>
